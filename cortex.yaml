@@ -1,0 +1,10 @@
+openapi: 3.0.1
+info:
+  title: appancluster
+  x-cortex-tag: appancluster
+  x-cortex-git:
+    github:
+      repository: cremerica/appancluster
+  x-cortex-custom-metadata:
+    cortex-template-version: 0.1
+    cortex-generated-timestamp: 2025-08-31T21:58:30.484963465
